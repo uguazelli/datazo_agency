@@ -1,11 +1,11 @@
-# Diretrizes de marca
+# Brand guidelines
 
-- **Fonte e versão da identidade**
-- **Status, aprovação e responsável**
-- **Logos e arquivos autorizados**
-- **Cores e suas funções**
-- **Tipografia e hierarquia**
-- **Estilo de imagem e tom de voz**
-- **Restrições e situações a evitar**
+- **Brand source and version**
+- **Status, approval, and owner**
+- **Approved logos and assets**
+- **Colors and their roles**
+- **Typography and hierarchy**
+- **Image style and tone of voice**
+- **Restrictions and things to avoid**
 
-Quando a identidade estiver aprovada, registre os valores reutilizáveis em `palette.json` ou no formato definido no projeto. Registre o Brand Kit no briefing do cliente.
+Once the identity is approved, record reusable values in `palette.json` or another format agreed for the project. Record the approved Canva Brand Kit in the client brief.

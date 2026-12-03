@@ -1,23 +1,23 @@
-# Briefing do cliente
+# Client brief
 
-- **Cliente e segmento**
-- **Serviços a divulgar**
-- **Público, idioma e região atendida**
-- **Objetivo e canal de contato autorizado**
-- **Tom de voz e referências aprovadas**
-- **Restrições de copy, uso de imagem e aprovação**
+- **Client and industry**
+- **Services to promote**
+- **Audience, content language, and service area**
+- **Goal and approved contact channel**
+- **Tone of voice and approved references**
+- **Copy, image usage, and approval requirements**
 
-## Identidade e Canva
+## Brand identity and Canva
 
-- **Origem da marca e status de aprovação**
-- **Pasta do cliente no Canva**
-- **Brand Kit no Canva, se existir**
-- [Diretrizes de marca](brand/Brand_Guideline.md)
+- **Brand source and approval status**
+- **Client folder in Canva**
+- **Canva Brand Kit, if available**
+- [Brand guidelines](brand/Brand_Guideline.md)
 
-## Séries de conteúdo
+## Recurring content series
 
-| Série | Formato e promessa | Exemplos de episódios | Master editável | Status |
+| Series | Format and audience takeaway | Episode examples | Editable master | Status |
 | --- | --- | --- | --- | --- |
 | | | | | |
 
-Registre aqui as séries aprovadas para reutilizar nas próximas campanhas. Indique quais aberturas, legendas e encerramentos se repetem. Cada episódio deve responder a uma pergunta diferente, mostrar um caso novo ou entregar outra dica útil. Marque ideias provisórias e registre os links dos masters no Canva ou dos projetos de Reel.
+Record approved series for future campaigns. Note which openings, caption styles, and closing cards recur. Give each episode a different question, example, or useful takeaway. Mark proposals as provisional and link the Canva masters or Reel projects.

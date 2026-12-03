@@ -20,4 +20,6 @@ Open the agency project in your LLM workspace. For the stages you need, paste th
 
 **Simple revisions.** Use 06 or 07 with the existing campaign path and the exact change requested. Return to 04 only if the goal, offer, format, budget, or audience changes materially.
 
+Write internal briefs, brand guidelines, and reports in English. Use the client’s agreed language for captions, narration, subtitles, and design copy.
+
 The prompts use Datazo’s default of no new spend. They ask before changing tools, incurring charges, or publishing on the client’s behalf.

@@ -1,12 +1,12 @@
-# Briefing da campanha
+# Campaign brief
 
-- **Objetivo, público e CTA**
-- **Peças por formato, duração e texto**
-- **Identidade e referências aprovadas**
-- **Origem da mídia e licença ou autorização**
-- **Ferramentas e alternativas acordadas**
-- **Pasta e links dos designs editáveis no Canva**
-- **Fontes de vídeo, áudio e legendas, quando houver**
-- **Arquivos de entrega e status de aprovação**
+- **Goal, audience, and CTA**
+- **Deliverables by format, duration, and copy**
+- **Approved identity and references**
+- **Media source and license or permission**
+- **Agreed tools and alternatives**
+- **Canva campaign folder and editable design links**
+- **Video, audio, and subtitle sources when applicable**
+- **Deliverables and approval status**
 
-Registre cada link editável com o nome da peça. Crie `assets/` e `exports/` quando a campanha precisar desses arquivos.
+Record each editable link alongside the deliverable name. Create `assets/` and `exports/` when the campaign needs those files.

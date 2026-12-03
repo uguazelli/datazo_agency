@@ -1,13 +1,15 @@
-# Datazo · Fluxo de conteúdo para clientes
+# Datazo · Client Content Workflow
 
-O [fluxo de prompts](prompts/README.md) organiza briefing, marca, pesquisa, planejamento, produção, revisão e resultados. Use os prompts correspondentes às peças de cada campanha.
+The [numbered workflow prompts](prompts/README.md) cover intake, brand design, research, planning, production, review, and performance. Run the prompts that match each campaign's deliverables.
 
-O [modelo de cliente](clients/_template/brief.md) reúne o briefing, as diretrizes de marca e o briefing de campanha. Use uma cópia local para cada cliente e registre no briefing as pastas e os arquivos editáveis no Canva.
+The [client template](clients/_template/brief.md) includes a brief, brand guidelines, and a campaign brief. Use a local copy for each client and record the Canva folders and editable design links in their briefs.
 
-| Pasta local | Conteúdo |
+| Local folder | Contents |
 | --- | --- |
-| `clients/<cliente>/brand/` | Diretrizes e arquivos aprovados da marca |
-| `clients/<cliente>/campaigns/AAAA-MM-tema/` | Plano, copy, links dos designs, mídia, arquivos editáveis e exports |
-| `clients/<cliente>/research/AAAA-MM-DD/` | Relatório de tendências e referências, quando houver |
+| `clients/<client>/brand/` | Brand guidelines and approved assets |
+| `clients/<client>/campaigns/YYYY-MM-topic/` | Campaign plan, copy, design links, media, editable files, and exports |
+| `clients/<client>/research/YYYY-MM-DD/` | Trend reports and references when needed |
 
-As skills `$datazo-create-client-content` e `$datazo-creative-trend-research` dão suporte aos prompts no Codex. Este repositório público guarda os prompts e modelos em branco. Mantenha os arquivos dos clientes no espaço de trabalho autorizado.
+Use `$datazo-create-client-content` to set up or reuse local client and Canva folders and record their links once the destinations are confirmed. It can find an existing Brand Kit. If a kit needs to be created, the current Canva connector leaves that step to the Canva interface. Use `$datazo-creative-trend-research` when you need fresh references.
+
+Write internal documentation in English and client-facing copy in the client's agreed language. This public repository holds reusable prompts and blank templates. Keep client files in the authorized workspace.
