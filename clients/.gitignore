@@ -1,0 +1,5 @@
+# This public repository tracks only blank client templates.
+/*
+!/.gitignore
+!/_template/
+.DS_Store
